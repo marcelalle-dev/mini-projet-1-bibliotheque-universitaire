@@ -5,6 +5,8 @@ universitaire : catalogue d'ouvrages et d'exemplaires, lecteurs (étudiants et
 enseignants), emprunts, retours, prolongations, retards et pénalités, tableau
 de bord, persistance JSON et menu en console.
 
+> Projet académique de programmation orientée objet, réalisé par **Marcel ALLE** dans le cadre du cours « Sprint créatif », ESCAE-Bénin, filière SIL, 2e année. [Portfolio](https://marcelalle.is-a.dev)
+
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Tests](https://img.shields.io/badge/tests-62%20réussis-brightgreen)
 ![PEP 8](https://img.shields.io/badge/PEP%208-conforme-brightgreen)
@@ -298,3 +300,11 @@ python scripts/generer_rapport_pdf.py
 
 Réalisé avec l'assistance de Claude Code (outil d'IA), mentionné en co-auteur
 des commits.
+
+## Licence
+
+Distribué sous licence MIT : voir [LICENSE](LICENSE).
+
+## Summary in English
+
+Object-oriented Python application that manages loans in a university library: books and copies, readers (students and teachers with different quotas and loan periods), loans, returns, single extensions, late penalties, a dashboard and a console menu. Data is saved to JSON after every change, with atomic writes, a backup copy and recovery from corrupted files. Standard library only; 62 unit tests with unittest. Academic project, ESCAE-Benin.
